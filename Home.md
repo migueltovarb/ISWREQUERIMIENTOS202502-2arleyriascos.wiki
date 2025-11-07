@@ -5,19 +5,12 @@ Este proyecto consiste en el desarrollo de una plataforma web para la gestión i
 El sistema permite:
 
 * Registrar, editar y eliminar productos en el inventario, incluyendo datos como código, nombre, categoría, precio, cantidad y proveedor.
-
 * Gestionar proveedores, almacenando información de contacto, NIT, correo y productos suministrados.
-
 * Registrar movimientos de entrada y salida de productos, actualizando automáticamente el stock disponible.
-
 * Generar reportes de inventario, movimientos y proveedores filtrados por fecha, categoría o estado, con exportación a PDF o Excel.
-
 * Emitir alertas automáticas cuando los productos alcanzan el stock mínimo configurado.
-
 * Administrar usuarios y roles, controlando los permisos de acceso según el perfil (Administrador, Empleado, Supervisor).
-
 * Realizar copias de seguridad automáticas o manuales de la base de datos para proteger la información.
-
 * Visualizar un panel general (dashboard) con estadísticas de productos, stock disponible y valor total del inventario.
 
 La aplicación está diseñada para operar tanto en entornos locales como en red, con interfaz responsiva, notificaciones visuales y validaciones en tiempo real, garantizando la trazabilidad completa del inventario y reduciendo errores humanos en la gestión diaria.
@@ -48,7 +41,7 @@ Toda la documentación formal del sistema, incluyendo la Especificación de Requ
 Arley David Riascos Sayalpud
 Estudiante de Ingeniería de Software
 
-Información del Curso
+## **Información del Curso**
 
 Materia: Ingeniería de Requisitos
 Período Académico: 2025-02
